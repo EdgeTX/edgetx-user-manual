@@ -21,6 +21,12 @@ Not all radios go into Bootloader or DFU mode the same way. Below you will find 
 Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functional, which prevented DFU mode from being enabled. However, in the current version of the radio, the DFU button has been fixed and is now working correctly.
 {% endhint %}
 
+### Eachine TX16s
+
+**Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
+
+**DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio.
+
 ### Flysky NV14 / EL18
 
 <figure><img src="../.gitbook/assets/EL18 DFU.png" alt="" width="456"><figcaption><p>FlySky NV14/EL18 DFU button</p></figcaption></figure>
@@ -60,6 +66,18 @@ Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functiona
 **DFU:** Turn off the radio transmitter. Press and hold the DFU button (circled in the image below) and plug in the USB cable, release the DFU button.<br>
 
 <figure><img src="../.gitbook/assets/st16_DFU_button.png" alt=""><figcaption></figcaption></figure>
+
+### HelloRadioSky V12
+
+**Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
+
+**DFU**: Turn off the radio transmitter. Press and hold MDL button, while plugging in the USB cable.
+
+### HelloRadioSky V15, V16/V16R
+
+**Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
+
+**DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio.
 
 ### iFlight Commando8
 
@@ -144,12 +162,6 @@ Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpic
 **DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio (power button LED should light up). Momentarily press the SYSTEM (SYS) button for the radio to enter the DFU mode.
 
 ### RadioMaster (All others - Boxer, TX12, Zorro, TX16S MK1/MK2)
-
-**Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
-
-**DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio.
-
-### Eachine TX16s
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
