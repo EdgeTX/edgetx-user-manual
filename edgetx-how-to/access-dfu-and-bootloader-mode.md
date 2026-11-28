@@ -9,19 +9,17 @@ metaLinks:
 
 Not all radios go into Bootloader or DFU mode the same way. Below you will find descriptions how to get into Bootlader and DFU mode for many EdgeTX radios.
 
-### BETAFPV LiteRadio 3 Pro
-
-<figure><img src="../.gitbook/assets/LR3Prodfu.png" alt="" width="375"><figcaption><p>BETAFPV LiteRadio 3 Pro Bootloader and DFU Button</p></figcaption></figure>
-
-**Bootloader**: Turn off the radio transmitter. Press the Bootloader button and Power button, release at the same time.
-
-**DFU**: Turn off the radio transmitter. Press and hold the DFU button and plug in the USB cable, release the DFU button.
-
 {% hint style="info" %}
-Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functional, which prevented DFU mode from being enabled. However, in the current version of the radio, the DFU button has been fixed and is now working correctly.
+This page only covers radio handsets supported as of EdgeTX 2.12. If your handset is not listed because it is no longer supported or only works with an earlier version of EdgeTX, use the version selector to choose the manual for the EdgeTX version you are using.
 {% endhint %}
 
 ### Eachine TX16s
+
+**Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
+
+**DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio.
+
+### Fatfish F16
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
@@ -39,7 +37,7 @@ Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functiona
 
 <figure><img src="../.gitbook/assets/nb4p-dfu-reset.png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Bootloader:** Press and hold both of the buttons marked SW1 (on either side of the grip) and power on the radio. You can release them once in the bootloader. Use TR3 to scroll, left SW1 for RTN, right SW1 for ENTER (when viewed from rear).&#x20;
+**Bootloader:** Press and hold both of the buttons marked SW1 (on either side of the grip) and power on the radio. You can release them once in the bootloader. Use TR3 to scroll, left SW1 for RTN, right SW1 for ENTER (when viewed from rear).
 
 **DFU:** Press and hold the DFU button located on the left side of the grip (when viewed from the rear) while connecting the USB to the radio (via it's external battery bank) with both the radio and battery bank powered off.<br>
 
@@ -51,7 +49,7 @@ Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functiona
 
 **DFU:** Turn off the radio transmitter. Turn the radio over so you are looking at the back of it. Remove the left side battery cover. Use a non-conductive (i.e. plastic) object to press and hold the DFU button down, and plug in the USB cable. Release the DFU button. The cooling fan will be running at full speed if you have done this correctly.
 
-### Flysky PL18 / PL18 EV
+### Flysky PL18 / PL18 EV / PL18U
 
 <figure><img src="../.gitbook/assets/PL18Dfu.png" alt="" width="375"><figcaption><p>PL18 PL18 EV DFU Button</p></figcaption></figure>
 
@@ -73,7 +71,7 @@ Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functiona
 
 **DFU**: Turn off the radio transmitter. Press and hold MDL button, while plugging in the USB cable.
 
-### HelloRadioSky V14, V15, V16/V16R
+### HelloRadioSky V14/V14LCD, V15, V16/V16R
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
@@ -87,11 +85,28 @@ Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functiona
 
 **DFU**: Turn off the radio transmitter. Conect the USB cable from your computer to your radio. Hold down the Boot button, then push and hold the Power button. The screen will stay dark, the LEDs will run from left to right. Radio is now in DFU mode.
 
-### Jumper T12/T16/T18
+### iFlight Commando 14
+
+**Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and do the normal power-on sequence for this radio: short press, then long press the power button.
+
+**DFU**: Turn off the radio transmitter.
+
+1. Plug in the USB cable.
+2. Hold the left 5-way trim switch down (press it in, do not pull it down).
+3. Do the normal power-on sequence for this radio: short press, then long press the power button.
+4. The battery charge state LEDs should animate sequentially, indicating the radio has entered DFU mode.
+
+### Jumper T16/T18
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
 **DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio.
+
+### Jumper T18 H7
+
+**Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
+
+**DFU**: Turn off the radio transmitter. Remove the battery to access the DFU button in the battery compartment. Press and hold the DFU button and plug in the USB cable, release the DFU button.
 
 ### Jumper T12 MAX
 
@@ -101,7 +116,7 @@ Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functiona
 
 **DFU**: Turn off the radio transmitter. Press and hold the DFU button and plug in the USB cable, release the DFU button.
 
-### Jumper T14/T15
+### Jumper T14/T15/T15 Pro/T15 H7
 
 <figure><img src="../.gitbook/assets/T15-dfu-button.png" alt=""><figcaption><p>Jumper T14/T15 DFU Button</p></figcaption></figure>
 
@@ -109,9 +124,9 @@ Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functiona
 
 **DFU**: Turn off the radio transmitter. Press and hold the DFU button and plug in the USB cable, release the DFU button.
 
-### Jumper T-20/T-20S
+### Jumper T20/T20S/T22
 
-<figure><img src="../.gitbook/assets/T20DFU.png" alt="" width="563"><figcaption><p>Jumper T-20 DFU Button</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/T20DFU.png" alt="" width="563"><figcaption><p>Jumper T20 DFU Button</p></figcaption></figure>
 
 {% hint style="info" %}
 Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpick to gently push the button to avoid damage.
@@ -123,13 +138,7 @@ Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpic
 
 **DFU**: Turn off the radio transmitter. Press and hold the DFU button and plug in the USB cable, release the DFU button.
 
-### Jumper T-Lite
-
-**Bootloader**: Turn off the radio transmitter. Push both the two inner horizontal trim buttons together and press the power button.
-
-**DFU**: Turn off the radio transmitter. Plug in the USB cable.
-
-### Jumper T-Pro / T-Pro V2
+### Jumper T-Pro V2 / T-Pro S / Bumblebee
 
 <figure><img src="../.gitbook/assets/T-ProDFU.png" alt="" width="375"><figcaption><p>Jumper T-Pro DFU Button</p></figcaption></figure>
 
@@ -137,7 +146,7 @@ Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpic
 
 **DFU**: Turn off the radio transmitter. Press and hold the DFU button and plug in the USB cable, release the DFU button.
 
-### RadioMaster GX12
+### RadioMaster GX10 / GX12
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
@@ -161,8 +170,14 @@ Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpic
 
 **DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio (power button LED should light up). Momentarily press the SYSTEM (SYS) button for the radio to enter the DFU mode.
 
-### RadioMaster (All others - Boxer, TX12, Zorro, TX16S MK1/MK2)
+### RadioMaster (All others - Boxer, TX12 MK2, Zorro, TX16S MK1/MK2)
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
 **DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio.
+
+### Senduwing H17
+
+**Bootloader**: TODO
+
+**DFU**: TODO
