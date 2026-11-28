@@ -73,7 +73,7 @@ Note: In early versions of the LiteRadio 3 Pro, the DFU button was non-functiona
 
 **DFU**: Turn off the radio transmitter. Press and hold MDL button, while plugging in the USB cable.
 
-### HelloRadioSky V15, V16/V16R
+### HelloRadioSky V14, V15, V16/V16R
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
