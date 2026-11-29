@@ -178,6 +178,7 @@ Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpic
 
 ### Senduwing H17
 
-**Bootloader**: TODO
+**Bootloader**: Turn off the radio transmitter. Hold trim T1 (bottom trim hat of cyclic stick) towards right and trim T4 (upper trim hat of cyclic stick) towards left and press the power button:\
+![](../.gitbook/assets/grafik.png)
 
-**DFU**: TODO
+**DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio.
