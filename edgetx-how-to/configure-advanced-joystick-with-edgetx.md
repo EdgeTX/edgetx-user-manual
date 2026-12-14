@@ -110,13 +110,13 @@ Sim Dpad emulates a **directional pad** also known as **hat switch** or point of
 4. **Buttons as axis**: Some applications need analog button information. Use a mixer to forward the digital button state to an analog axis.
 5. **Ghost buttons**: For Joysticks and Gamepads the required minimum amount of buttons is automatically created. Similarly if only button 15 is configured the missing buttons 0 - 14 are automatically created. These buttons have no input and are always off.
 6. **Android** generally supports buttons 0 to 14 with the same mapping as Linux. Support for buttons in bold is [mandatory](https://source.android.com/docs/compatibility/14/android-14-cdd#7261_button_mappings) for all Android devices.
-7. **Widows** generally supports buttons 0 to 9 with the same mapping as Xbox.
+7. **Windows** generally supports buttons 0 to 9 with the same mapping as Xbox.
 
 | EdgeTX    | **Android** / Linux         | Dualsense | **Windows** / XBox | USB HID ID |
 | --------- | --------------------------- | --------- | ------------------ | ---------- |
 | button 0  | **BTN\_A** - 304            | square    | **A**              | 0x00090001 |
 | button 1  | **BTN\_B** - 305            | cross     | **B**              | 0x00090002 |
-| button 2  | BTN\_C - 305                | circle    | **X**              | 0x00090003 |
+| button 2  | BTN\_C - 306                | circle    | **X**              | 0x00090003 |
 | button 3  | **BTN\_X** - 307            | triangle  | **Y**              | 0x00090004 |
 | button 4  | **BTN\_Y** - 308            | L1        | **left bumper**    | 0x00090005 |
 | button 5  | BTN\_Z - 309                | R1        | **right bumper**   | 0x00090006 |

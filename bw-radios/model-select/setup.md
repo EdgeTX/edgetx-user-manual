@@ -262,8 +262,8 @@ In **Classic mode**, the radio's configured output channels will be sent to the 
 * Ch 4 - X Rotation
 * Ch 5 - Y Rotation
 * Ch 6 - Z Rotation
-* Ch 7 - Dial
-* Ch 8 - Slider
+* Ch 7 - Slider
+* Ch 8 - Dial
 * CH 9 - Ch 32 - Buttons 1 - 24
 
 In **Advanced mode** you can configure the following additional options:

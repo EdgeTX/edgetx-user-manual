@@ -13,7 +13,7 @@ metaLinks:
 2. EdgeTX performs configurable input processing including dead bands, mixing, and non-linear scaling.
 3. A wide variety of [controllers](https://edgetx.org/supportedradios/) run EdgeTX. By default all devices output the same "Classic Joystick" report format with 8 analog axis and 24 digital buttons.
 4. Buttons are digital (0 = off, 1 = on).
-5. Analog axis have 11 bit resoultion.
+5. Analog axis have 11 bit resolution.
 
 ### Linux: evdev
 

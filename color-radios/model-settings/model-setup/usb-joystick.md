@@ -23,8 +23,8 @@ If using the radio as a USB Joystick, both internal and external RF modules shou
 * Ch4 - X Rotation
 * Ch 5 - Y Rotation
 * Ch 6 - Z Rotation
-* Ch 7 - Dial
-* Ch 8 - Slider
+* Ch 7 - Slider
+* Ch 8 - Dial
 * CH 9 - Ch 32 - Buttons 1 - 24
 
 <figure><img src="../../../.gitbook/assets/usbjoystick.png" alt=""><figcaption><p>USB Joystick Advanced mode</p></figcaption></figure>
