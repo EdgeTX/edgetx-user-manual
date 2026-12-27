@@ -10,7 +10,7 @@ Your input channels may default to a different order based on the settings defin
 The Inputs section is also commonly referred to as "**Dual Rates"** as it was previously called this in earlier versions of OpenTX.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/color_inputs.png" alt=""><figcaption><p>Inputs screen in Model Settings</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/color_inputs.png" alt=""><figcaption><p>Inputs screen in Model Setup</p></figcaption></figure>
 
 Selecting the **+** **button** will show you a list of available inputs that can be configured. After selecting an input, the input configuration page for that input will open. Selecting an existing input will give you the following options:
 

@@ -1,6 +1,6 @@
 # Model Setup
 
-<div data-full-width="false"><figure><img src="../../.gitbook/assets/color_model-settings.png" alt=""><figcaption><p>Model Settings section</p></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../../.gitbook/assets/color_model-settings.png" alt=""><figcaption><p>Model Setup section</p></figcaption></figure></div>
 
 The **Model Setup** group in the [Quick Menu](../user-interface/#quick-menu) contains all the options to configure your model. Open the Quick Menu and select **Model Setup** to see its pages, then select the page you want. You can also short press the **\[MDL]** button to go straight to the **Model Settings** page. Once a page is open, use the **\[PAGE>]** and **\[PAGE<]** buttons to move between the pages.
 

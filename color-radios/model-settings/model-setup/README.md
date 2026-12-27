@@ -4,7 +4,7 @@ description: General model settings
 
 # Model Settings
 
-<div align="center"><figure><img src="../../../.gitbook/assets/color_model-settings.png" alt=""><figcaption><p>Model Setup tab under Model Settings</p></figcaption></figure></div>
+<div align="center"><figure><img src="../../../.gitbook/assets/color_model-settings.png" alt=""><figcaption><p>Model Settings screen</p></figcaption></figure></div>
 
 The **Model Settings** page is the first page in the [Model Setup](../) group and is where you start to configure your model. It contains the following settings:
 

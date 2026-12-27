@@ -1,6 +1,6 @@
 # Apps
 
-<figure><img src="../../.gitbook/assets/color_apps.png" alt=""><figcaption><p>Tools Screen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_apps.png" alt=""><figcaption><p>Apps screen</p></figcaption></figure>
 
 The **Apps** page in the **Tools** group of the [Quick Menu](../user-interface/#quick-menu) is where you can select Lua script-based tools for execution. Lua scripts that are located on the SD card in the `\SCRIPTS\TOOLS` folder will be listed here. Selecting a tool will execute it in full-screen mode. By default, EdgeTX includes several tools. Other tools can be downloaded and added to the SD card as well. The following tools are included in the default EdgeTX SD card.
 

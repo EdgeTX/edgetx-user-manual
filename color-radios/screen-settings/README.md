@@ -14,14 +14,14 @@ To add another main view, select **Add Screen** in the **UI Setup** group. To re
 * **Trims** - Toggles whether the trim bars will be visible on the selected main view.
 * **Mirror** - Toggles whether to mirror the selected widget layout.
 
-<figure><img src="../../.gitbook/assets/color_ui-setup_top-bar.png" alt=""><figcaption><p>User Interface screen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_ui-setup_top-bar.png" alt=""><figcaption><p>Top Bar screen</p></figcaption></figure>
 
 Selecting **Top Bar** in the **UI Setup** group will open the top bar configuration screen. It contains the following options:
 
 * **Top bar Setup Widgets button** - Sets up the widgets that will be displayed on the top bar. See [**Setting up widgets**](./#setting-up-widgets) below for information on how to setup widgets.
 * **Widget Size** - Allows you to configure the width of the widget zones to be shown in the top bar, at the expense of the number of widget zones you can have.
 
-<div><figure><img src="../../.gitbook/assets/color_ui-setup_top-bar_widgets.jpg" alt=""><figcaption><p>Top Bar Widget Setup</p></figcaption></figure> <figure><img src="../../.gitbook/assets/color_ui-setup_widgets.png" alt=""><figcaption><p>Main View Widget Setup</p></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/color_ui-setup_top-bar_widgets.png" alt=""><figcaption><p>Top Bar Widget Setup</p></figcaption></figure> <figure><img src="../../.gitbook/assets/color_ui-setup_widgets.png" alt=""><figcaption><p>Main View Widget Setup</p></figcaption></figure></div>
 
 ### Setting up widgets
 
