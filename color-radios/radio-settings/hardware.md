@@ -22,6 +22,11 @@ The ADC filter is a filter for the proportional channels (sticks, pots, sliders)
 
 **Mute if no sound: -** When enabled, puts the transmitter in mute mode until a sound needs to be played. This prevents interference noise from high-powered TX modules from coming out of the transmitter speakers.
 
+**Trainer lead** (select radios) - Sets the type of trainer cable that you use. Only available on the FlySky PL18, PL18EV, PL18U, EL18, NV14, NB4+, PA01 and ST16.
+
+* **Crossover** - The default. Use this with the trainer lead supplied with the radio.
+* **Standard** - Use this with a standard straight trainer lead.
+
 ### **Internal RF Type**
 
 Select the module type for the internal module bay. Options are: **Multi, XJT, ISRM, CRSF**. When **CRSF** is selected, you can also select the baud rate. You can read more about baud rates [here](https://www.expresslrs.org/2.0/quick-start/transmitters/tx-prep/).

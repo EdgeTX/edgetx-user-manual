@@ -34,7 +34,7 @@ The input configuration page allows you to edit the input configuration paramete
 
 <figure><img src="../../../.gitbook/assets/color_inputs_multiple-lines.jpg" alt=""><figcaption><p>Example of multiple input lines under one input</p></figcaption></figure>
 
-* **Source** - The physical control used for the input. In addition to physical controls, you can also specify MAX (always returns 100), MIN (always returns -100), cyclics, trim switches, channel values and more. Moving the physical control after the source has been selected will automatically map it to that input.
+* **Source** - The physical control used for the input. In addition to physical controls, you can also specify MAX (always returns 100), MIN (always returns -100), cyclics, trim switches, channel values and more. Moving the physical control after the source has been selected will automatically map it to that input. On radios with a built-in motion sensor (IMU), the tilt of the radio can also be used (**TltX** and **TltY**). If the sensor also reports G-force, **Accl** is available, which goes from -100 at 0 g to +100 at 4 g.
 * **Weight** - Percentage value of the stick travel to use (often referred to as "rates"). In addition to percentage value, you can use other inputs, physical controls, MAX (always returns 100), MIN (always returns -100), cyclics, trim switches, channel values and more, using the "SRC" button.
 * **Offset** - The value added to or subtracted from the input source. In addition to percentage value, you can use other inputs, physical controls, MAX (always returns 100), MIN (always returns -100), cyclics, trim switches, channel values and more, using the "SRC" button.
 * **Switch** - The switch that activates the input line. If no switches are defined then it is always active.
@@ -57,5 +57,9 @@ When selecting the gear button at the bottom of the screen, the following option
 **Side** - Specifies the input range for which this line setting is valid. If you select **---**, it will be valid in the entire range of Source values. If you select **x>0**, it will be valid in the upper half of the value of Source. If you select **x<0**, it will be valid in the lower half of the value of Source.
 
 **Trim** - Specifies whether or not to include the trim values in this input. Additionally, you can select a different trim to use for this input.
+
+{% hint style="warning" %}
+When the input is reversed, by a negative weight or by a custom curve that slopes downwards, the trim is reversed as well. This is new in EdgeTX 3.0. If you have updated from an earlier version, check the trims of models with reversed inputs before flying.
+{% endhint %}
 
 **Modes** - Specifies which flight modes this input is active for.

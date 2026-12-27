@@ -166,6 +166,8 @@ Whenever a new model is loaded, EdgeTX will conduct pre-flight checks based on t
 * **ON**- Positions are checked against manually configured pot and slider positions. To manually set the check position, select the item that you want to set, and long-press the **\[Enter]** button to set its current position for the check.
 * **Auto** - Positions are checked for pots and sliders and compared to the last automatically saved position before the radio was turned off or the model was changed.
 
+<figure><img src="../../.gitbook/assets/bw128_setup_misc.png" alt=""><figcaption><p>Center beep, ADC filter and USB mode</p></figcaption></figure>
+
 **Ctr Beep** - Allows you to turn on/off the center beep function for the individual sticks, pots, and sliders by highlighting them with the **\[roller]** or **\[dial]** and pressing the button. When a switch is highlighted, the function is enabled.
 
 **Glob. Funcs** - When enabled, global functions programmed in the radio settings will apply to this model. When disabled, global functions will not apply to this model.
@@ -175,6 +177,8 @@ Whenever a new model is loaded, EdgeTX will conduct pre-flight checks based on t
 {% hint style="info" %}
 The ADC filter is a filter for the proportional channels (sticks, pots, sliders), smoothing out smaller fast movements that occur due to noise in the system electronics. Normally, this filter should be _disabled_ for models with flight controllers.
 {% endhint %}
+
+**USB mode** - Sets what happens when a USB cable is plugged into the USB data port while this model is active. Options are: **Global**, **Ask**, **Joyst** (Joystick), **SDCard** (Storage), and **Serial**. **Global** is the default and uses the **USB Mode** set in [Radio Setup](../radio-settings/radio-setup.md). Any other option takes priority over the radio setting.
 
 #### Internal / External RF
 
@@ -243,6 +247,7 @@ The **USB Joystick** has two possible modes, **Classic** and **Advanced**.
 
 {% hint style="info" %}
 If using the radio as a USB Joystick, both internal and external RF modules should be turned off. When configured as such, the mixer will run at 1000Hz when in Joystick mode (which is needed for F.Sim competitors). Additionally, it also displays mixer run time in statistic/debug screen. This will result in increased performance when connected to a computer via USB.\
+\
 \
 The advanced joystick mode is not available for black-and-white display radios with less than 1 MB of flash memory due to this feature not fitting into the available memory footprint.
 {% endhint %}

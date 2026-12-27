@@ -40,12 +40,14 @@ Below are all the available functions in EdgeTX, what they do, as well as what a
 * **Value** - Type of vibration pattern. Options are: 0 - 3.
 * **Repeat** - Frequency to repeat the vibration pattern. Options are **!-** (do not vibrate at startup even if the switch is active), **-** (vibrate once), **1** thru **60** (vibrate every xx seconds).
 
-**Inst. Trim** (Instant Trim) - Sets all trims to the current values of their respective sticks.
+**Instant Trim** - Sets all trims to the current values of their respective sticks.
 
 **Lua** (Lua Script) - Executes the Lua script defined in the value field. The Lua script must be located in /SCRIPTS/FUNCTIONS/ folder on the SD card. Lua scripts that display information on the screen cannot be executed with this special function.
 
 * **Value** - LUA script file to play from the SD card.
 * **Repeat** - Frequency to repeat the Lua script. Options are: **ON** (repeat indefinitely as long as switch is active) or **1x** (once)
+
+**No Keys** (select radios) - Locks the radio's keys while the switch is active, and unlocks them when it is not. Only available on radios that have a key lock, and only when **Key lock** is enabled in [Radio Setup](../radio-settings/radio-setup.md).
 
 **Overr.=** (Channel Override) - Overrides the defined channel with the defined value.
 
@@ -72,7 +74,7 @@ Below are all the available functions in EdgeTX, what they do, as well as what a
 * **Switch** - Which customizable switch to press
 * **Time** - How long to press the customizable switch for. Options are 0.0 to 25.5 seconds. Input to the button will be ignored while this time is being served, allowing this to automate a press of the button, and block input (and retrigger of the function) until the time has elapsed.
 
-**RacingMode** - Enables racing mode (low latency) for FrSky Archer RS receivers. Racing mode must also be enabled in External RF Module Settings.
+**Racing Mode** - Enables racing mode (low latency) for FrSky Archer RS receivers. Racing mode must also be enabled in External RF Module Settings.
 
 **Reset** (Reset Timer)- Resets the timer or telemetry specified in the value back to their initial values.
 
@@ -92,7 +94,7 @@ Below are all the available functions in EdgeTX, what they do, as well as what a
 * **Timer** - Options are **Tmr 1, Tmr 2, Tmr 3**
 * **Value** - The range is 00:00:00 to 08:59:59
 
-**SetFailsafe** - Sets the custom failsafe values for the configured RF module (Internal/External) to the current stick position when activated. For this option to work, the Failsafe mode for the RF module must be set to **custom**.
+**Set Failsafe** - Sets the custom failsafe values for the configured RF module (Internal/External) to the current stick position when activated. For this option to work, the Failsafe mode for the RF module must be set to **custom**.
 
 **Set Screen** - Sets the telemetry screen or return to main view screen.
 

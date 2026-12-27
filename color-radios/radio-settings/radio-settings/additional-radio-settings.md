@@ -31,6 +31,10 @@ The volume for alerts and warnings and sounds that are played with the **Play tr
 
 The volume for background .wav files (music) that are played with the **BGMusic** special function
 
+**Control**
+
+A switch, pot, slider or other source that sets the volume directly. Set it to **---** to use the **Volume** slider above. "Overridden by SF/GF" is shown next to it while a **Volume** special function or global function is active, as that function takes priority.
+
 ### Variometer
 
 <figure><img src="../../../.gitbook/assets/color_radio-settings_variometer.png" alt=""><figcaption><p>Variometer options</p></figcaption></figure>
@@ -102,9 +106,30 @@ The backlight turns on when there are alarms or warnings.
 
 Sliders that set the backlight brightness level used while the backlight is "on" (per the Mode setting above) and while it is "off" (dimmed) respectively.
 
+#### Control
+
+A switch, pot, slider or other source that sets the brightness, between the OFF brightness and the ON brightness. Set it to **---** to use the ON brightness setting. "Overridden by SF/GF" is shown next to it while a **Backlight** special function or global function is active, as that function takes priority.
+
 #### Keys Backlight (select radios)
 
 Toggles a separate backlight for the radio's buttons. Only available on radios with backlit buttons (e.g. the Jumper T18).
+
+### Status LED (select radios)
+
+<figure><img src="../../../.gitbook/assets/color_radio-settings_status-led.png" alt=""><figcaption><p>Status LED options (shown on a RadioMaster TX15)</p></figcaption></figure>
+
+Sets the color that the radio's status LED shows for each state. Only available on radios whose status LED can show more than one color, and only the colors that the LED can show are listed.
+
+* **Error** - Used while a warning or error message is displayed, such as a throttle or switch warning.
+* **Ready** - Used when the radio is ready, but no RF module is transmitting.
+* **Transmitting** - Used when the internal or external RF module is transmitting.
+
+The defaults are red for **Error**, blue for **Ready** and green for **Transmitting**. If the LED cannot show one of these colors, another color is used.
+
+Radios with a dimmable status LED also have these settings:
+
+* **Brightness** - The brightness of the status LED.
+* **Control** - A switch, pot, slider or other source that sets the brightness. Set it to **---** to use the **Brightness** slider. The LED is never turned off completely.
 
 ### GPS
 

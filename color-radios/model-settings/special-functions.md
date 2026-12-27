@@ -51,7 +51,7 @@ Below are all the available functions in EdgeTX, what they do, as well as what o
 * **Value** - Type of vibration pattern. Options are: 0 - 4.
 * **Repeat** - Frequency to repeat the vibration pattern. Options are **!1x** (do not vibrate at startup even if the switch is active), **1x** (vibrate once), **1s** thru **60s** (vibrate every xx seconds).
 
-**Inst. Trim** (Instant Trim)- Sets all trims to the current values of their respective sticks.
+**Instant Trim**- Sets all trims to the current values of their respective sticks.
 
 **LCD to Video** (select radios) - Switches the radio's screen output to its analog video (FPV) output. Only available on the F16, the sole colorlcd radio with this video-out hardware.
 
@@ -59,6 +59,8 @@ Below are all the available functions in EdgeTX, what they do, as well as what o
 
 * **Value** - LUA script file to play from the SD card.
 * **Repeat** - Frequency to repeat the Lua script. Options are: **ON** (repeat indefinitely as long as switch is active) or **1x** (once)
+
+**No Keys** (select radios) - Locks the radio's keys while the switch is active, and unlocks them when it is not. Only available on radios that have a key lock, and only when **Key lock** is enabled in [Key Shortcuts](../radio-settings/radio-settings/additional-radio-settings.md#key-shortcuts).
 
 **No Touch** - Disables the touch interface for touchscreen-enabled radios.
 
@@ -87,7 +89,7 @@ Below are all the available functions in EdgeTX, what they do, as well as what o
 * **Switch** - Which customizable switch to press.
 * **Time** - How long to press the customizable switch for. Options are 0.0 to 25.5 seconds. Input to the switch will be ignored while this time is being served, allowing this to automate a press and block input (and retrigger of the function) until the time has elapsed.
 
-**RacingMode** - Enables racing mode (low latency) for FrSky Archer RS receivers. Racing mode must also be enabled in External RF Module Settings.
+**Racing Mode** - Enables racing mode (low latency) for FrSky Archer RS receivers. Racing mode must also be enabled in External RF Module Settings.
 
 **Reset** (Reset Timer)- Resets the timer or telemetry specified in the value back to their initial values.
 
@@ -107,7 +109,7 @@ Below are all the available functions in EdgeTX, what they do, as well as what o
 * **Timer** - Options are **Timer 1, Timer 2, Timer 3**
 * **Value** - The range is 00:00:00 to 08:59:59
 
-**SetFailsafe** - Sets the custom failsafe values for the selected module (Internal/External) to the current stick position when activated. For this option to work, the Failsafe mode for the RF module must be set to **custom**.
+**Set Failsafe** - Sets the custom failsafe values for the selected module (Internal/External) to the current stick position when activated. For this option to work, the Failsafe mode for the RF module must be set to **custom**.
 
 **Set Main Screen** - Changes the current visible screen to the screen number defined.
 

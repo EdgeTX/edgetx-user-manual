@@ -30,4 +30,7 @@ Calculated sensors contain the additional configuration options:
   * **Consumpt:** Calculates the power consumption (mAh) by cumulatively adding the values of the sensor selected in the **Current sensor** field.
   * **Distance:** Calculates the distance between the receiver and the radio using the sensors selected in the **GPS sensor** and **Alt sensor** fields.
 * **Source 1, 2, 3, 4:** For the Add, Average, Minimum, Maximum, Multiply, and Totalize formulas, these are the sensors that will provide the argument values used in the formula defined above. (The Cell, Consumpt, and Distance formulas instead use their own dedicated source fields, described above.)
+* **Global variables as a source:** For the Add, Average, Minimum, Maximum and Multiply formulas, a global variable can be used as a source instead of a sensor. The value is used as it is displayed, including its decimals. An inverted global variable is subtracted, or for Multiply, the result is divided by it (shown as **/GV1**). For example, multiplying the battery voltage by **/GV1**, with GV1 set to the number of cells, gives the average cell voltage.
 * **Persistent:** When selected the sensor values will be saved when switching between models or powering down the radio.
+
+<figure><img src="../../../.gitbook/assets/color_telemetry_calculated-sensor.png" alt=""><figcaption><p>Calculated sensor that divides the battery voltage by a global variable</p></figcaption></figure>

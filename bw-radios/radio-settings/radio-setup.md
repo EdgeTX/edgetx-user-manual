@@ -10,7 +10,7 @@ The **Radio Setup** screen is where you configure basic settings for your radio.
 
 **One log per day** - When enabled, only one SD card log file is created per day for a given model, rather than a new file each time logging is started.
 
-**Lock keys (select radios)** - When enabled, holding the two keys named in the option's label together (e.g. "Lock keys (SYS+MDL)") locks the radio's keys. The specific key combo shown varies by radio model. Only available on radios with a suitable layout or sufficient hardware keys.
+**Key lock (select radios)** - When enabled, holding the two keys named in the option's label together (e.g. "Key lock (SYS+MDL hold)") locks the radio's keys. The specific key combo shown varies by radio model. Only available on radios with a suitable layout or sufficient hardware keys.
 
 **Batt. range** - Sets the maximum and minimum voltage for the battery meter. This should be set based on the type of battery you are using.
 
@@ -36,6 +36,8 @@ The **Radio Setup** screen is where you configure basic settings for your radio.
 **Wav volume -** The volume for alerts and warnings and sounds that are played with the **Play track** special function
 
 **Bg volume -** The volume for background .wav files (music) that are played with the **BGMusic** special function
+
+**Control -** A switch, pot, slider or other source that sets the volume directly. Set it to **---** to use the **Volume** setting above. "Overridden by SF/GF" is shown below it while a **Volume** special function or global function is active, as that function takes priority.
 
 **Startup sound -** When enabled (default setting), plays the "Welcome to EdgeTX" sound on radio startup. The relevant file is located in `/SOUNDS/??/SYSTEM/hello.wav` (where \`??\` represents the two letter directory for your sound pack).
 
@@ -99,7 +101,21 @@ Note: In order for the variometer to function, it must be turned on via the **Va
 
 **Contrast** - For LCD displays, adjusts the screen contrast setting. For OLED displays. adjusts the OLED brightness level.
 
+**Control** - A switch, pot, slider or other source that sets the brightness directly. Set it to **---** to use the **Brightness** setting above. "Overridden by SF/GF" is shown below it while a **Backlight** special function or global function is active, as that function takes priority.
+
 **Alarm** - The backlight turns on when there are alarms or warnings.
+
+<figure><img src="../../.gitbook/assets/bw128_radio-setup_status-led.png" alt=""><figcaption><p>Status LED Settings</p></figcaption></figure>
+
+### Status LED (select radios)
+
+Sets the color that the radio's status LED shows for each state. Only available on radios whose status LED can show more than one color, and only the colors that the LED can show are listed.
+
+* **Error** - Used while a warning or error message is displayed, such as a throttle or switch warning. The default is red.
+* **Ready** - Used when the radio is ready, but no RF module is transmitting. The default is blue.
+* **Transmitting** - Used when the internal or external RF module is transmitting. The default is green.
+
+If the LED cannot show one of the default colors, another color is used.
 
 <figure><img src="../../.gitbook/assets/bw128_radio-setup_misc1.png" alt=""><figcaption><p>Misc Settings</p></figcaption></figure>
 
@@ -153,7 +169,9 @@ Only available on radios with a built-in gyro used for tilt/motion-based virtual
 
 <figure><img src="../../.gitbook/assets/bw128_radio-setup_misc3.png" alt=""><figcaption></figcaption></figure>
 
-**USB Mode** - Sets the default action when a USB cable is plugged into the USB data port and the radio is powered on. Options are: **Ask** (ask on connect, the default), **Joyst** (Joystick) , **SDCard** (Storage), and **Serial**.
+**USB Mode** - Sets the default action when a USB cable is plugged into the USB data port and the radio is powered on. Options are: **Ask** (ask on connect, the default), **Joyst** (Joystick) , **SDCard** (Storage), and **Serial**. If the active model has its own USB mode in the model's [Setup](../model-select/setup.md) screen, the model's setting is used instead and is shown below this option.
+
+**Charge when on** (select radios) - When disabled, the radio's battery is not charged while the radio is turned on and connected through the USB data port.
 
 **Def Chan Ord** - The default channel order for new models and the trainer screen. The letters stand for: **A** = Aileron, **E** = Elevator, **T** = Throttle, **R** = Rudder. Changing this setting does not affect existing models. On Surface Radios, the letters stand for **S**=Steering, **T**=Throttle.
 

@@ -34,7 +34,9 @@ The **Radio Settings** screen is where you configure basic settings for your rad
 
 **Play delay** (sw. mid pos) - The minimum time in milliseconds a switch must be in the middle position before a special function will get activated. This is used to prevent the middle position from being activated on a three-position switch when switching from low position to high position.
 
-**USB Mode** - Sets the default action when a USB cable is plugged into the USB data port and the radio is powered on. Options are: **Ask**, **Joystick**, **Storage**, and **Serial**.
+**USB Mode** - Sets the default action when a USB cable is plugged into the USB data port and the radio is powered on. Options are: **Ask**, **Joystick**, **Storage**, and **Serial**. If the active model has its own [USB Mode](../../model-settings/model-setup/other.md) setting, the model's setting is used instead and is shown next to this option.
+
+**Charge while radio on** (select radios) - When disabled, the radio's battery is not charged while the radio is turned on and connected through the USB data port.
 
 **Hats Mode:** how the hat switches will function (_**NV14, EL18 and PL18/PL18EV only**_).
 

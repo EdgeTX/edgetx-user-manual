@@ -25,9 +25,9 @@ Selecting an output line will give you the following options:
 The output configuration screen has the following configuration options:
 
 * **Name** - Name for the Output up to 6 characters.
-* **Subtrim** - The subtrim value (max 100). It can also be set to a global variable by pressing the "GV" button and then selecting the desire global variable from the dropdown menu.
-* **Min** - Minimum output limit. Commonly used to prevent servo binding on models that use servos for the control surfaces. This line will be shown in **bold and highlighted** if the input for this channel is in the lower half of the range.
-* **Max** - Maximum output limit. Commonly used to prevent servo binding on models that use servos for the control surfaces. This line will be shown in **bold and highlighted** if the input for this channel is in the upper half of the range.
+* **Subtrim** - The subtrim value (max 100). Press the "SRC" button to use a source instead of a fixed value, and then select it from the dropdown menu. The source can be an input, pot, slider, channel, global variable and more.
+* **Min** - Minimum output limit. As with the subtrim, a source can be used by pressing the "SRC" button. Commonly used to prevent servo binding on models that use servos for the control surfaces. This line will be shown in **bold and highlighted** if the input for this channel is in the lower half of the range.
+* **Max** - Maximum output limit. As with the subtrim, a source can be used by pressing the "SRC" button. Commonly used to prevent servo binding on models that use servos for the control surfaces. This line will be shown in **bold and highlighted** if the input for this channel is in the upper half of the range.
 * **Inverted** - Select this option if you want to invert the output value.
 * **Curve** - Specify the custom curve (in any) that you want to use for this output. See [Curves](../curves.md) for more information about custom defined curves.
 * **PPM Center** - Specify the pulse-width value for the center value of the output channel (between 1000 - 2000). Changing this will shift the entire output range, including upper and lower limits.

@@ -39,7 +39,7 @@ The input configuration page allows you to edit the input configuration paramete
 
 **Line Name** - Name of the individual line in the input. Multiple physical inputs can be mapped to one input by adding an additional input line under the input.
 
-**Source** - The physical control used for the input. In addition to physical controls, you can also specify MAX (always returns 100), MIN (always returns -100), cyclic, trim switches, channel values, global variables and more. Moving the physical control after the source has been selected will automatically map it to that input. Long press **\[Enter]** to bring up the list of available source categories.
+**Source** - The physical control used for the input. In addition to physical controls, you can also specify MAX (always returns 100), MIN (always returns -100), cyclic, trim switches, channel values, global variables and more. Moving the physical control after the source has been selected will automatically map it to that input. Long press **\[Enter]** to bring up the list of available source categories. On radios with a built-in motion sensor (IMU), the tilt of the radio can also be used (**TltX** and **TltY**). If the sensor also reports G-force, **Accl** is available, which goes from -100 at 0 g to +100 at 4 g.
 
 **Scale** - Shown only when Source is set to a telemetry sensor. Converts the raw sensor value's scale for use as the input source.
 
@@ -67,5 +67,9 @@ Values for weight, offset and curve % can also be defined by a configured global
 **Side** - Specifies the input range for which this line setting is valid. If you select **---**, it will be valid in the entire range of Source values. If you select **x>0**, it will be valid in the upper half of the value of Source. If you select **x<0**, it will be valid in the lower half of the value of Source.
 
 **Trim** - Specifies whether or not to include the trim values in this input. Additionally, you can select a different trim to use for this input.
+
+{% hint style="warning" %}
+When the input is reversed, by a negative weight or by a custom curve that slopes downwards, the trim is reversed as well. This is new in EdgeTX 3.0. If you have updated from an earlier version, check the trims of models with reversed inputs before flying.
+{% endhint %}
 
 Pressing the **\[PAGE>]** button will take you to the **Mixes** screen.

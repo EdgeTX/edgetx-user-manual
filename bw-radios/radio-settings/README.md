@@ -18,4 +18,8 @@ _**NOTE: The wizard does not create a new model, it only configures the currentl
 Additional EdgeTX compatible Lua scripts can be downloaded from: [https://github.com/EdgeTX/lua-scripts](https://github.com/EdgeTX/lua-scripts)
 {% endhint %}
 
+### PWM output (select radios)
+
+This tool is built into the firmware, so it does not need a script on the SD card. It outputs the value of a channel as a servo signal, for example to test a servo. Only available on the RadioMaster MT12. Select the channel to use as the source, or **---** to turn the output off. The output stops when you leave the tool.
+
 Pressing the **\[PAGE>]** button will take you to the **SD Card** screen.

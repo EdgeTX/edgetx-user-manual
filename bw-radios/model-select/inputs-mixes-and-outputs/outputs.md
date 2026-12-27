@@ -23,9 +23,9 @@ Selecting an output line will give you the following options:
 The output configuration screen has the following configuration options:
 
 * **Name** - Name for the Output up to 6 characters.
-* **Subtrim** - The subtrim value (max 100). It can also be set to a global variable by long-pressing the **\[Enter]** button to switch to GV Mode and then selecting the desire global variable.
-* **Min** - Minimum output limit. Commonly used to prevent servo binding on models that use servos for the control surfaces. This line will be shown in **bold** if the input for this channel is in the lower half of the range.
-* **Max** - Maximum output limit. Commonly used to prevent servo binding on models that use servos for the control surfaces. This line will be shown in **bold** if the input for this channel is in the upper half of the range.
+* **Subtrim** - The subtrim value (max 100). Long press **\[Enter]** to bring up a menu that lets you use a source instead of a fixed value. The source can be an input, pot, channel, global variable and more.
+* **Min** - Minimum output limit. As with the subtrim, a source can be used by long-pressing **\[Enter]**. Commonly used to prevent servo binding on models that use servos for the control surfaces. This line will be shown in **bold** if the input for this channel is in the lower half of the range.
+* **Max** - Maximum output limit. As with the subtrim, a source can be used by long-pressing **\[Enter]**. Commonly used to prevent servo binding on models that use servos for the control surfaces. This line will be shown in **bold** if the input for this channel is in the upper half of the range.
 * **Direction**- Select **---** for normal output value, **INV** if you want to invert the output value.
 * **Curve** - Specify the custom curve (in any) that you want to use for this output. See **Curves** for more information about custom-defined curves.
 * **PPM Center** - Specify the pulse-width value for the center value of the output channel (between 1000 - 2000). Changing this will shift the entire output range, including upper and lower limits.

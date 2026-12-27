@@ -124,6 +124,7 @@ Displays the selected model name and picture (if configured in model settings). 
 Shows the channel output values in a bar graph. The number of channels that are displayed is dependent on the size of the widget. The configurable options are:
 
 * **First channel** - selects the first channel to display in the widget.
+* **Last channel** - selects the last channel to display in the widget.
 * **Fill background** - Adds a solid background color to the widget when enabled
 * **BG Color** - Opens the color picker to choose the color for the background.
 * **Text Color** - Opens the color picker to choose the color for the text.
