@@ -36,7 +36,7 @@ Companion can update STM32H7-based radios in one of two ways - via UF2 or DFU mo
 4. Choose the `Radio -> Write Firmware to Radio` option. If Companion does not detect your radio in either DFU or UF2 mode, it will show a warning message - resolve the issue, and press the "Detect" button on the next screen if the radio was not detected.
 5. Load / locate the firmware file if it is not already selected, and choose `Write to TX` when ready. It is advisable to back up your current firmware if you have not done so recently.
 
-<div><figure><img src="../.gitbook/assets/Companion Write Firmware UF2.png" alt=""><figcaption><p>Flysky PA01 in Bootloader (UF2) Mode</p></figcaption></figure> <figure><img src="../.gitbook/assets/Companion Write Firmware DFU.png" alt=""><figcaption><p>RadioMaster TX15 in DFU Mode</p></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/companion_write-firmware_uf2.png" alt=""><figcaption><p>Flysky PA01 in Bootloader (UF2) Mode</p></figcaption></figure> <figure><img src="../.gitbook/assets/companion_write-firmware_dfu.png" alt=""><figcaption><p>RadioMaster TX15 in DFU Mode</p></figcaption></figure></div>
 
 {% hint style="info" %}
 If you flash via DFU, initially your radio screen will be blank, and then will change to indicate it is in "DFU Mode" when it is in the second stage of flashing the firmware. See below on the RadioMaster TX15.

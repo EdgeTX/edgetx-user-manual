@@ -1,6 +1,6 @@
 # Model Notes and Checklists
 
-<div><figure><img src="../.gitbook/assets/screenshot_tx16s_25-12-28_08-50-01.png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/howto_model-notes_color.png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/howto_model-notes_bw.png" alt=""><figcaption></figcaption></figure></div>
 
 As you start using more complex models, or retire some models to only fly infrequently, remembering how you have the various switches and controls configured, or certain peculiarities to the startup or setup of a craft can start to be a challenge. This is where Model Notes can come in handy.\
 \
@@ -46,7 +46,7 @@ SC\dn = Air
 
 Which will be displayed on the transmitter display as:
 
-<figure><img src="../.gitbook/assets/2025-12-28_08-27.png" alt=""><figcaption><p>Color display example</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_switch-symbols_color.png" alt=""><figcaption><p>Color display example</p></figcaption></figure>
 
 {% hint style="warning" %}
 Character alignment is different on color and black and white displays... the `\up` and `\dn` symbols only take up one character space on black and white displays, thus `-` is the same size as the arrows.
@@ -60,7 +60,7 @@ SC- = Horizon
 SC\dn = Air
 ```
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption><p>Black and White display example</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_switch-symbols_bw.png" alt=""><figcaption><p>Black and White display example</p></figcaption></figure>
 
 ### Interactive Checklist Items
 
@@ -73,7 +73,7 @@ This line will not be a checklist item
 =GPS lock before takeoff 
 ```
 
-<div><figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/howto_model-notes_checkbox-items_color.png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/howto_model-notes_checkbox-items_bw.png" alt=""><figcaption></figcaption></figure></div>
 
 ### Other Symbols
 
@@ -93,7 +93,7 @@ For example, the following codes in model notes will result in the below output 
 215\215
 ```
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption><p>As shown on color display. The leading numbers are only for reference.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_other-symbols_color.png" alt=""><figcaption><p>As shown on color display. The leading numbers are only for reference.</p></figcaption></figure>
 
 ## Usage
 
@@ -104,9 +104,9 @@ As mentioned in the beginning, there are three general modes of operation, as fo
 When detected, model notes can be selected via the Quick Menu / Main Menu on color screen transmitter handsets, and via the popup menu on B\&W screen radios (long press enter to show this).\
 <br>
 
-<figure><img src="../.gitbook/assets/screenshot_tx16s_25-12-28_08-33-15.png" alt=""><figcaption><p>Model Notes entry in color display Quick Menu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_quick-menu_color.png" alt=""><figcaption><p>Model Notes entry in color display Quick Menu</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption><p>Model Notes entry on Black and White display</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_menu_bw.png" alt=""><figcaption><p>Model Notes entry on Black and White display</p></figcaption></figure>
 
 ### Checklist
 
@@ -117,6 +117,6 @@ Once you have enabled the Checklist item under Pre Start Checks (for [color,](..
 Once you have also enabled the Interactive option under the Pre Start Checks (for [color,](../color-radios/model-settings/model-setup/preflight-checks.md) for [B\&W](../bw-radios/model-select/setup.md#pre-start-checks)), when you have a correctly formatted model notes file, the model notes will be displayed, and you will be required to tick off all the checklist items before you can continue to use the model. The screen will automatically scroll as necessary to jump to the next item that needs to be checked, allowing you to mix explanatory notes and checklist items. Once all items are complete, it will jump to the bottom of the checklist, at which point you can then exit.\
 <br>
 
-<figure><img src="../.gitbook/assets/screenshot_tx16s_25-12-28_09-18-12.png" alt=""><figcaption><p>Interactive checklist on color screen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_interactive-checklist_color.png" alt=""><figcaption><p>Interactive checklist on color screen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption><p>Interactive checklist on B&#x26;W screen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_interactive-checklist_bw.png" alt=""><figcaption><p>Interactive checklist on B&#x26;W screen</p></figcaption></figure>

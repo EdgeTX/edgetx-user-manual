@@ -109,7 +109,7 @@ This is where model template files are stored. By default, it will have the foll
 
 This folder contains the theme packs for EdgeTX. The EdgeTX SD card comes with several theme packs automatically installed.
 
-<figure><img src="../../.gitbook/assets/themes4.jpg" alt=""><figcaption><p>EdgeTX Installed theme packs</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_storage_theme-packs.jpg" alt=""><figcaption><p>EdgeTX Installed theme packs</p></figcaption></figure>
 
 You can download and add additional themes from: [https://github.com/EdgeTX/themes](https://github.com/EdgeTX/themes).
 

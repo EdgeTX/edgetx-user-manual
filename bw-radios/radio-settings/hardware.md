@@ -99,7 +99,7 @@ The debug section allows for testing and debugging of the analog controls and ke
 
 <div><figure><img src="../../.gitbook/assets/bw128_hardware_analogs.png" alt=""><figcaption><p>Debug Analogs screen</p></figcaption></figure> <figure><img src="../../.gitbook/assets/bw128_hardware_keys.png" alt=""><figcaption><p>Debug Keys screen</p></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/bw128_radio_setup_hardware_debug_cs.png" alt=""><figcaption><p>Debug Customizable Switches</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_hardware_customizable-switches.png" alt=""><figcaption><p>Debug Customizable Switches</p></figcaption></figure>
 
 **Debug Analogs** - These screens will show you the data for your analog controls (Sticks, Sliders, Pots, 6-position switch). There are two views - Calibrated Analogs, Raw Analogs (5 Hz).
 

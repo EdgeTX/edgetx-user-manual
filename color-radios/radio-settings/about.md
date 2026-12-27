@@ -1,6 +1,6 @@
 # About
 
-<figure><img src="../../.gitbook/assets/color_about (1).png" alt=""><figcaption><p>Version screen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_about.png" alt=""><figcaption><p>Version screen</p></figcaption></figure>
 
 The Version screen displays information about the current EdgeTX version that is being used:
 

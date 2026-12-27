@@ -8,7 +8,7 @@ Ensure that telemetry data is being received by the radio and the sensors have b
 
 Press the \[MDL] button to open the Model Settings screen and navigate to the [Logical Switches](../color-radios/model-settings/logical-switches.md) page. Create a new logical switch with the following configuration:
 
-<figure><img src="../.gitbook/assets/howto-batt-alert-screen1.png" alt=""><figcaption><p>Create Logical Switch LS1 for a low voltage alert</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_battery-alert_logical-switch_edit.png" alt=""><figcaption><p>Create Logical Switch LS1 for a low voltage alert</p></figcaption></figure>
 
 * **Function** use **a\<x**
 * **V1** is the telemetry sensor that you want to use for this alert. In this example we are using the RxBt telemetry sensor
@@ -17,7 +17,7 @@ Press the \[MDL] button to open the Model Settings screen and navigate to the [L
 
 This logical switch will activate when the TX battery is below 7.4V for the duration of 10 seconds.
 
-<figure><img src="../.gitbook/assets/howto-batt-alert-screen2.png" alt=""><figcaption><p>Logical Switch for the low voltage alert</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_battery-alert_logical-switch.png" alt=""><figcaption><p>Logical Switch for the low voltage alert</p></figcaption></figure>
 
 **Step 2:** Create a [Special Function](../color-radios/model-settings/special-functions.md) that announces the battery value once the logical switch is activated.
 
@@ -29,4 +29,4 @@ Press the \[MDL] button to open the Model Settings screen and navigate to the [S
 * **Repeat**: Set the value for how often it should repeat the announcement. In this example it is every 10 seconds
 * **Enable**: Enable the Special Function to make it active
 
-<figure><img src="../.gitbook/assets/howto-batt-alert-screen3.png" alt=""><figcaption><p>Special Function which plays the low voltage value every 10 seconds</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_battery-alert_special-function_edit.png" alt=""><figcaption><p>Special Function which plays the low voltage value every 10 seconds</p></figcaption></figure>

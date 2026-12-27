@@ -6,7 +6,7 @@ The **Apps** page in the **Tools** group of the [Quick Menu](../user-interface/#
 
 #### Model Locator (by RSSI)
 
-<figure><img src="../../.gitbook/assets/rssi.jpg" alt=""><figcaption><p>Model Locator tool</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_apps_model-locator.jpg" alt=""><figcaption><p>Model Locator tool</p></figcaption></figure>
 
 The Model Locator tool helps to find a lost model based on the RSSI (if still available). The widget produces an audio representation (variometer style) of the RSSI from the lost model. The widget will also display the RSSI in a visible colorized bar (0-100%).
 
@@ -16,7 +16,7 @@ Only shown when the current model has a GPS sensor configured. Helps locate a lo
 
 #### Spectrum (INT)
 
-<figure><img src="../../.gitbook/assets/spectrum-int.jpg" alt=""><figcaption><p>Spectrum Analyzer (INT) tool</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_apps_spectrum-int.jpg" alt=""><figcaption><p>Spectrum Analyzer (INT) tool</p></figcaption></figure>
 
 The Spectrum Analyzer tool will show the strength of signals in the 2.4GHz band. It uses the internal MULTI-Module as a 2.4GHz spectrum analyzer.
 
@@ -42,7 +42,7 @@ Only available on radios with a built-in microphone. Records audio to the SD car
 
 #### Wizard Loader
 
-<div><figure><img src="../../.gitbook/assets/wizard1.jpg" alt=""><figcaption><p>Wizard Loader tool</p></figcaption></figure> <figure><img src="../../.gitbook/assets/wizard2.jpg" alt=""><figcaption><p>Plane Wizard</p></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/color_apps_wizard-loader.jpg" alt=""><figcaption><p>Wizard Loader tool</p></figcaption></figure> <figure><img src="../../.gitbook/assets/color_apps_wizard-loader_plane.jpg" alt=""><figcaption><p>Plane Wizard</p></figcaption></figure></div>
 
 The Wizard Loader tool assists you in setting up a new model by running a setup wizard for a particular model type. Once the model type is selected, the wizard will take you through a series of prompts and then configure your selected model based on the information provided.
 

@@ -19,7 +19,7 @@ On the [Radio Settings](../radio-settings/radio-settings/) page, you can configu
 
 ### NV14 and EL18
 
-<div><figure><img src="../../.gitbook/assets/hat1 (1).png" alt=""><figcaption><p>Keys mode</p></figcaption></figure> <figure><img src="../../.gitbook/assets/hat2.png" alt=""><figcaption><p>Trims mode</p></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/color_hats-mode_keys_el18.png" alt=""><figcaption><p>Keys mode</p></figcaption></figure> <figure><img src="../../.gitbook/assets/color_hats-mode_trims_el18.png" alt=""><figcaption><p>Trims mode</p></figcaption></figure></div>
 
 #### To switch between modes on-the-fly
 

@@ -15,7 +15,7 @@ Selecting the **+** **button** will create a new mix and open the mixes configur
 * **Paste before** - pastes the copied or moved mix line before the selected mix line.
 * **Paste after** - pastes the copied or moved mix line before the selected mix line.
 
-<figure><img src="../../../.gitbook/assets/Mixes2.jpg" alt=""><figcaption><p>Mixes with Show Mixer Monitors enabled</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/color_mixes_monitors.jpg" alt=""><figcaption><p>Mixes with Show Mixer Monitors enabled</p></figcaption></figure>
 
 **Show mixer monitors** - Selecting this option will display a bar graph on the mix channels showing the current value for that mix channel.
 

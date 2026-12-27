@@ -6,7 +6,7 @@ In order to update from OpenTX to EdgeTX you will need to have both OpenTX & Edg
 
 Turn on your radio, navigate to **Radio Settings**, **Hardware** and scroll down to the bottom of the screen and select **EEPROM backup**. If you do not have this option, then your radio does not store your data in EEPROM and this step can be skipped.
 
-<figure><img src="../.gitbook/assets/update14.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/update_radio_eeprom-backup.png" alt=""><figcaption></figcaption></figure>
 
 With your radio powered on, plug your radio into your computer via USB. When prompted by your radio for the USB mode, select **USB Storage**.
 
@@ -16,7 +16,7 @@ Start OpenTX Companion.
 
 Select the **Backup radio to file** icon from the left side of the screen as shown below. Select a saving location (desktop is fine) and give it a descriptive name.
 
-<figure><img src="../.gitbook/assets/update1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/update_companion_backup-radio.png" alt=""><figcaption></figcaption></figure>
 
 After the file has been saved, close OpenTX Companion. Unplug the radio from the computer and power it off.
 
@@ -70,15 +70,15 @@ Open EdgeTX Companion. If you have not already done so, create a radio profile f
 
 In the upper left corner of Companion, select **File**, then **Open**, then select the OpenTX Backup file that you made at the very beginning. A warning message will be displayed. Click **OK**.
 
-<figure><img src="../.gitbook/assets/update11.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/update_companion_restore-warning.png" alt=""><figcaption></figcaption></figure>
 
 You will then see all your models from OpenTX in EdgeTX Companion. Click on the **Write models and Settings to Radio** button. It will warn you that it will overwrite all the models on your radio. Click **Yes.**
 
-<figure><img src="../.gitbook/assets/update12.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/update_companion_write-models.png" alt=""><figcaption></figcaption></figure>
 
 The models and settings will be written to the radio. A message will be displayed when complete. Click on **OK**. Unplug your radio from the USB port and close EdgeTX Companion.
 
-<figure><img src="../.gitbook/assets/update13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/update_companion_write-complete.png" alt=""><figcaption></figcaption></figure>
 
 ### Congratulations, you have now successfully migrated to EdgeTX!
 

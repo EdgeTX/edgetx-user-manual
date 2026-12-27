@@ -20,7 +20,7 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 ### Flysky NV14 / EL18
 
-<figure><img src="../.gitbook/assets/EL18 DFU.png" alt="" width="456"><figcaption><p>FlySky NV14/EL18 DFU button</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_flysky-nv14-el18.png" alt="" width="456"><figcaption><p>FlySky NV14/EL18 DFU button</p></figcaption></figure>
 
 **Bootloader**: Turn off the radio transmitter. Pull both trims inward and press both power buttons.
 
@@ -28,7 +28,7 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 ### Flysky Noble+ (NB4+)
 
-<figure><img src="../.gitbook/assets/nb4p-dfu-reset.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_flysky-nb4-plus.png" alt="" width="563"><figcaption></figcaption></figure>
 
 **Bootloader:** Press and hold both of the buttons marked SW1 (on either side of the grip) and power on the radio. You can release them once in the bootloader. Use TR3 to scroll, left SW1 for RTN, right SW1 for ENTER (when viewed from rear).
 
@@ -36,7 +36,7 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 ### Flysky PA01
 
-<figure><img src="../.gitbook/assets/pa01_dfu.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_flysky-pa01.png" alt=""><figcaption></figcaption></figure>
 
 **Bootloader:** Turn off the radio transmitter. Pull both horizontal trims (T1 and T4) inwards, and press the power button.
 
@@ -44,7 +44,7 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 ### Flysky PL18 / PL18 EV / PL18U
 
-<figure><img src="../.gitbook/assets/PL18Dfu.png" alt="" width="375"><figcaption><p>PL18 PL18 EV DFU Button</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_flysky-pl18.png" alt="" width="375"><figcaption><p>PL18 PL18 EV DFU Button</p></figcaption></figure>
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trims (TR7 and TR8) together and press both power buttons.
 
@@ -56,7 +56,7 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 **DFU:** Turn off the radio transmitter. Press and hold the DFU button (circled in the image below) and plug in the USB cable, release the DFU button.<br>
 
-<figure><img src="../.gitbook/assets/st16_DFU_button.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_flysky-st16.png" alt=""><figcaption></figcaption></figure>
 
 ### HelloRadioSky V12
 
@@ -72,7 +72,7 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 ### iFlight Commando8
 
-<figure><img src="../.gitbook/assets/Com8DFU.png" alt="" width="375"><figcaption><p>iFlight Commando8 Boot Button</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_iflight-commando8.png" alt="" width="375"><figcaption><p>iFlight Commando8 Boot Button</p></figcaption></figure>
 
 **Bootloader**: Turn off the radio transmitter. Press the Boot button and Power button, release at the same time.
 
@@ -103,7 +103,7 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 ### Jumper T12 MAX
 
-<figure><img src="../.gitbook/assets/T12MAX-dfu-button.png" alt=""><figcaption><p>Jumper T12 MAX DFU Button</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_jumper-t12-max.png" alt=""><figcaption><p>Jumper T12 MAX DFU Button</p></figcaption></figure>
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
@@ -111,7 +111,7 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 ### Jumper T14/T15/T15 Pro/T15 H7
 
-<figure><img src="../.gitbook/assets/T15-dfu-button.png" alt=""><figcaption><p>Jumper T14/T15 DFU Button</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_jumper-t14-t15.png" alt=""><figcaption><p>Jumper T14/T15 DFU Button</p></figcaption></figure>
 
 **Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
 
@@ -119,13 +119,13 @@ This page only covers radio handsets supported as of EdgeTX 2.12. If your handse
 
 ### Jumper T20/T20S/T22
 
-<figure><img src="../.gitbook/assets/T20DFU.png" alt="" width="563"><figcaption><p>Jumper T20 DFU Button</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_jumper-t20.png" alt="" width="563"><figcaption><p>Jumper T20 DFU Button</p></figcaption></figure>
 
 {% hint style="info" %}
 Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpick to gently push the button to avoid damage.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/T20V2.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_jumper-t20-v2.png" alt="" width="563"><figcaption></figcaption></figure>
 
 **Bootloader**: Turn off the radio transmitter. Push both trim hat switches inward together and press the power button.
 
@@ -133,7 +133,7 @@ Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpic
 
 ### Jumper T-Pro V2 / T-Pro S / Bumblebee
 
-<figure><img src="../.gitbook/assets/T-ProDFU.png" alt="" width="375"><figcaption><p>Jumper T-Pro DFU Button</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/dfu_jumper-t-pro.png" alt="" width="375"><figcaption><p>Jumper T-Pro DFU Button</p></figcaption></figure>
 
 **Bootloader**: Turn off the radio transmitter. Push both trim hat switches inward together and press the power button.
 
@@ -172,6 +172,6 @@ Note: To access the DFU button on v1, remove the antenna. For v2, use a toothpic
 ### Senduwing H17
 
 **Bootloader**: Turn off the radio transmitter. Hold trim T1 (bottom trim hat of cyclic stick) towards right and trim T4 (upper trim hat of cyclic stick) towards left and press the power button:\
-![](../.gitbook/assets/grafik.png)
+![](../.gitbook/assets/dfu_senduwing-h17.png)
 
 **DFU**: Turn off the radio transmitter. Plug in the USB cable to the USB port on the top of the radio.
