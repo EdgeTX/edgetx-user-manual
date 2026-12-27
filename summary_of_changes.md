@@ -4,6 +4,10 @@ Below is a summary of changes that affect the user interface and/or how EdgeTX f
 
 #### Generally
 
+* New hardware support:
+  * Flysky NB4+ ([d651b22](https://github.com/EdgeTX/edgetx/commit/d651b2237)), ST16 ([#6072](https://github.com/EdgeTX/edgetx/pull/6072)), PL18U (v2.11.2 or later) ([#6115](https://github.com/EdgeTX/edgetx/pull/6115)) and PA01 (v2.11.3 or later) ([#6393](https://github.com/EdgeTX/edgetx/pull/6393))
+  * HelloRadioSky V12 and V14 ([#5494](https://github.com/EdgeTX/edgetx/pull/5494)), and V16 ([#5317](https://github.com/EdgeTX/edgetx/pull/5317))
+  * RadioMaster GX12 ([#5703](https://github.com/EdgeTX/edgetx/pull/5703))
 * Support for next generation radios (based on H5/H7 microcontrollers) which will bring much faster color LCD and black & white radios, with lots more RAM and flash in order to bring new features and functionality ([#5228](https://github.com/EdgeTX/edgetx/pull/5228))
 * Can now use `u-blox` native binary protocol (rather than only NMEA) if adding a GPS to your handset ([#4689](https://github.com/EdgeTX/edgetx/pull/4689))
 * When editing telemetry sensor ratios, you can also see the percentage value to help give the value meaning ([#4649](https://github.com/EdgeTX/edgetx/pull/4649))
