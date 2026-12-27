@@ -1,6 +1,6 @@
 # Model Notes and Checklists
 
-<div><figure><img src="../.gitbook/assets/howto_model-notes_color.png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/howto_model-notes_bw.png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/howto_model-notes_color_v3.png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/howto_model-notes_bw_v3.png" alt=""><figcaption></figcaption></figure></div>
 
 As you start using more complex models, or retire some models to only fly infrequently, remembering how you have the various switches and controls configured, or certain peculiarities to the startup or setup of a craft can start to be a challenge. This is where Model Notes can come in handy.\
 \
@@ -35,7 +35,6 @@ When you are writing your notes you might want to reference switch positions, th
 * `\up` will give you the switch up arrow
 * `\dn` will give you the switch down arrow
 
-\
 Allowing you to write things like:
 
 ```
@@ -101,12 +100,12 @@ As mentioned in the beginning, there are three general modes of operation, as fo
 
 ### On Demand Model Notes
 
-When detected, model notes can be selected via the Quick Menu / Main Menu on color screen transmitter handsets, and via the popup menu on B\&W screen radios (long press enter to show this).\
+When detected, model notes can be selected via the **Model Setup** group of the Quick Menu on color screen transmitter handsets, and via the popup menu on B\&W screen radios (long press enter to show this).\
 <br>
 
-<figure><img src="../.gitbook/assets/howto_model-notes_quick-menu_color.png" alt=""><figcaption><p>Model Notes entry in color display Quick Menu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_quick-menu_color_v3.png" alt=""><figcaption><p>Model Notes entry in color display Quick Menu</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/howto_model-notes_menu_bw.png" alt=""><figcaption><p>Model Notes entry on Black and White display</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_menu_bw_v3.png" alt=""><figcaption><p>Model Notes entry on Black and White display</p></figcaption></figure>
 
 ### Checklist
 
@@ -117,6 +116,6 @@ Once you have enabled the Checklist item under Pre Start Checks (for [color,](..
 Once you have also enabled the Interactive option under the Pre Start Checks (for [color,](../color-radios/model-settings/model-setup/preflight-checks.md) for [B\&W](../bw-radios/model-select/setup.md#pre-start-checks)), when you have a correctly formatted model notes file, the model notes will be displayed, and you will be required to tick off all the checklist items before you can continue to use the model. The screen will automatically scroll as necessary to jump to the next item that needs to be checked, allowing you to mix explanatory notes and checklist items. Once all items are complete, it will jump to the bottom of the checklist, at which point you can then exit.\
 <br>
 
-<figure><img src="../.gitbook/assets/howto_model-notes_interactive-checklist_color.png" alt=""><figcaption><p>Interactive checklist on color screen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_model-notes_interactive-checklist_color_v3.png" alt=""><figcaption><p>Interactive checklist on color screen</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/howto_model-notes_interactive-checklist_bw.png" alt=""><figcaption><p>Interactive checklist on B&#x26;W screen</p></figcaption></figure>

@@ -3,8 +3,14 @@
 Not all radios go into Bootloader or DFU mode the same way. Below you will find descriptions how to get into Bootlader and DFU mode for many EdgeTX radios.
 
 {% hint style="info" %}
-This page only covers radio handsets supported as of EdgeTX 2.12. If your handset is not listed because it is no longer supported or only works with an earlier version of EdgeTX, use the version selector to choose the manual for the EdgeTX version you are using.
+This page only covers radio handsets supported as of EdgeTX 3.0. If your handset is not listed because it is no longer supported or only works with an earlier version of EdgeTX, use the version selector to choose the manual for the EdgeTX version you are using.
 {% endhint %}
+
+### BETAFPV NexRadio 14
+
+**Bootloader**: Turn off the radio transmitter. Pull both horizontal trim switches together and press the power button.
+
+**DFU**: Turn off the radio transmitter. Remove the left rubber grip on the back of the radio (left when viewed from the rear) to access the DFU button. Press and hold the DFU button and plug in the USB cable, release the DFU button.
 
 ### Eachine TX16s
 
