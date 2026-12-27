@@ -26,4 +26,4 @@ This section of the knowledge base will contain links to additional resources th
 
 See the [Contributors ](more/contributors.md)section for a list of direct and indirect contributors.
 
-#### EdgeTX User Manual © 2025 by EdgeTX is licensed under CC BY-SA 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/
+#### EdgeTX User Manual © 2026 by EdgeTX is licensed under CC BY-SA 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/
