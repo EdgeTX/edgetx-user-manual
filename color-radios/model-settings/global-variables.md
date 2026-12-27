@@ -25,4 +25,4 @@ The global variable configuration screen is where you assign a value and other c
   * Toggle switch disabled - global variable value for the selected flight mode is inherited from the flight mode defined in the drop-down.
   * Toggle switch enabled (highlighted) - the global variable value for the selected flight mode is manually defined in the text field.
 
-<figure><img src="../../.gitbook/assets/GVE2.png" alt=""><figcaption><p>Popup message of global variable change</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_global-variables_popup.png" alt=""><figcaption><p>Popup message of global variable change</p></figcaption></figure>

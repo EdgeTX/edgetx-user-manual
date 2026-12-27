@@ -2,7 +2,7 @@
 
 The Manage Models screen allows you to create new models, select which model is active, create and apply model labels, and create model templates.
 
-<figure><img src="../.gitbook/assets/color_manage-models (1).png" alt=""><figcaption><p>Manage Models screen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/color_manage-models.png" alt=""><figcaption><p>Manage Models screen</p></figcaption></figure>
 
 ### Selecting & managing existing models
 
@@ -74,7 +74,7 @@ The drop-down menu below the label list is for sorting the filtered models. Mode
 
 There are 4 layouts for the model list in the Manage Models page:
 
-<figure><img src="../.gitbook/assets/color_manage-models_layouts (1).png" alt=""><figcaption><p>Model List Layouts</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/color_manage-models_layouts.png" alt=""><figcaption><p>Model List Layouts</p></figcaption></figure>
 
 * Large image (2x2) - Default layout
 * Small image (3x3)

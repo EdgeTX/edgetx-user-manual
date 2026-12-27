@@ -56,7 +56,7 @@ If set to **Remain**, the counter will function like a countdown timer - countin
 * **Voice** - The radio will count down by second starting at the time designated.
 * **Haptic** - The radio will vibrate every second starting at the time designated.
 
-<figure><img src="../../.gitbook/assets/bw128_customisable_switches.png" alt=""><figcaption><p>Customizable Switches</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_setup_customizable-switches.png" alt=""><figcaption><p>Customizable Switches</p></figcaption></figure>
 
 ### **Customizable Switches**
 
@@ -235,7 +235,7 @@ _**Note:**_ Turning off a tab only hides the tab and does not change the items a
 **EXCEPTION:** Turning off the Global / Special Functions tab _**will**_ disable configured global / special functions for that model.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/bwjoy4.png" alt=""><figcaption><p>USB Joystick advanced mode settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_setup_usb-joystick_advanced.png" alt=""><figcaption><p>USB Joystick advanced mode settings</p></figcaption></figure>
 
 ### USB Joystick
 
@@ -275,7 +275,7 @@ In **Advanced mode** you can configure the following additional options:
 
 * **None** - Channel is not used
 
-<figure><img src="../../.gitbook/assets/bwjoy1.png" alt=""><figcaption><p>Button mode options for a selected channel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_usb-joystick_button.png" alt=""><figcaption><p>Button mode options for a selected channel</p></figcaption></figure>
 
 * **Btn** - Channel is used to simulate a button. Configuration options include:
   * **Inversion** - Inverts the output channel signal. Options are: **On** / **Off**
@@ -290,12 +290,12 @@ In **Advanced mode** you can configure the following additional options:
       * **2POS - 8 POS** - will map to the number of buttons that the switch has (ex: 3POS will map to 3 buttons).
   * **Button No:** The button number that the output will be mapped to and sent to the target device as.
 
-<figure><img src="../../.gitbook/assets/bwjoy2.png" alt=""><figcaption><p>Axis mode options for a selected channel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_usb-joystick_axis.png" alt=""><figcaption><p>Axis mode options for a selected channel</p></figcaption></figure>
 
 * **Axis** - The channel is used to simulate an axis and will be mapped to one of the target device's default axes.
   * Axis options are: **X**, **Y**, **Z**, **rotX** (rotation X), **rotY**, **rotZ**
 
-<figure><img src="../../.gitbook/assets/bwjoy3.png" alt=""><figcaption><p>Sim mode options for selected channel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_usb-joystick_sim.png" alt=""><figcaption><p>Sim mode options for selected channel</p></figcaption></figure>
 
 * **Sim** - The channel is used to simulate a common sim axis and it will be listed on the target device as the selected option (ex: Thr)
   * Sim Axis options are: **Ail**, **Ele**, **Rud**, **Thr, Acc**, **Brk**, **Steer**, **Dpad**

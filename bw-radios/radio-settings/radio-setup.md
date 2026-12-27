@@ -137,7 +137,7 @@ Only available on radios with a built-in gyro used for tilt/motion-based virtual
 
 **GPS Coords** - The GPS coordinate format that will be displayed.
 
-<figure><img src="../../.gitbook/assets/bw128_radio-setup_misc2 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_radio-setup_misc2.png" alt=""><figcaption></figcaption></figure>
 
 **Misc Settings**
 

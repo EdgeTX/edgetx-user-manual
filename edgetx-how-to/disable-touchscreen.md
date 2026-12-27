@@ -8,16 +8,16 @@ Therefore we can create a [global function](../color-radios/radio-settings/globa
 
 In the following example we use switch SF to disable the touch screen with a global function.
 
-<figure><img src="../.gitbook/assets/color_how-to_disable-touch_global-function_edit.png" alt=""><figcaption><p>create a global function to disable touch with switch SF</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_disable-touch_global-function_edit.png" alt=""><figcaption><p>create a global function to disable touch with switch SF</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/color_how-to_disable-touch_global-function.png" alt=""><figcaption><p>show the global function</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_disable-touch_global-function.png" alt=""><figcaption><p>show the global function</p></figcaption></figure>
 
 ## Disable touch screen with a special function
 
 Customizable switches or logical switches cannot be used in global functions. But we can use a special function to enable and disable the touch screen with a customizable switch.
 
-<figure><img src="../.gitbook/assets/color_how-to_disable-touch_customizable-switches.png" alt=""><figcaption><p>setup of customizable switches</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_disable-touch_customizable-switches.png" alt=""><figcaption><p>setup of customizable switches</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/color_how-to_disable-touch_special-function_edit.png" alt=""><figcaption><p>create a special function to disable touch with SW1</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_disable-touch_special-function_edit.png" alt=""><figcaption><p>create a special function to disable touch with SW1</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/color_how-to_disable-touch_special-function.png" alt=""><figcaption><p>list of special functions</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/howto_disable-touch_special-function.png" alt=""><figcaption><p>list of special functions</p></figcaption></figure>

@@ -1,6 +1,6 @@
 # Statistics
 
-<figure><img src="../../.gitbook/assets/bwstats.png" alt=""><figcaption><p>Statistics screen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_statistics.png" alt=""><figcaption><p>Statistics screen</p></figcaption></figure>
 
 The **Statistics** screen presents you with statistics regarding radio usage. All data is reset once the radio is powered off. The following information is provided:
 
@@ -14,7 +14,7 @@ Long pressing the **\[Roller]** or **\[Dial]** button will reset the Statistics 
 
 Pressing **\[PAGE>]** will take you to the **Debug** screens.
 
-<div><figure><img src="../../.gitbook/assets/bwdebug.png" alt=""><figcaption><p>Debug screen 1</p></figcaption></figure> <figure><img src="../../.gitbook/assets/bwdebug2.png" alt=""><figcaption><p>Debug screen 1</p></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/bw128_debug_1.png" alt=""><figcaption><p>Debug screen 1</p></figcaption></figure> <figure><img src="../../.gitbook/assets/bw128_debug_2.png" alt=""><figcaption><p>Debug screen 1</p></figcaption></figure></div>
 
 The **Debug** screen provides data points used by the developers when debugging issues in the software. Most users will not find the information useful on this screen unless debugging issues with developers. The following debug information is provided, and may change depending on handset capabilities and options configured.
 

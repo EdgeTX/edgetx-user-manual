@@ -52,7 +52,7 @@ Global variables are variables whose values are shared across all the configurat
 
 You can edit the value of the global variable by changing the value in the value text field. Selecting the global variable number will open the global variable configuration screen will give you the following options:
 
-<figure><img src="../../.gitbook/assets/bwfm3.png" alt=""><figcaption><p>Global Variables configuration screen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_global-variable_edit.png" alt=""><figcaption><p>Global Variables configuration screen</p></figcaption></figure>
 
 * **Name** - Name for the global variable. Three characters are allowed.
 * **Unit** - (optional) Allows you to add a **%** label to the displayed values when selected. It DOES NOT affect how the values are calculated.

@@ -2,7 +2,7 @@
 
 The user interface of EdgeTX can be navigated by physical buttons, the touch interface, or a combination of both.
 
-<figure><img src="../../.gitbook/assets/buttonnavigation.jpg" alt=""><figcaption><p>Common buttons for navigation</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_buttons.jpg" alt=""><figcaption><p>Common buttons for navigation</p></figcaption></figure>
 
 ### **Buttons:**
 
@@ -51,7 +51,7 @@ The Quick Menu is the main navigation menu. To open it, do one of the following:
 * Touch the EdgeTX icon in the upper left corner of a main view, or touch the main view itself.
 * Touch the icon in the upper left corner of any settings page.
 
-<figure><img src="../../.gitbook/assets/color_quick-menu (1).png" alt=""><figcaption><p>Main navigation menu</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/color_quick-menu.png" alt=""><figcaption><p>Main navigation menu</p></figcaption></figure>
 
 Touch the desired menu option to select it, or scroll to it using the roller and press the roller. The Quick Menu contains the following:
 

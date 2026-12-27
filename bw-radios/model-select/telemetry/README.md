@@ -6,7 +6,7 @@ The Telemetry screen is where you configure these sensors to use in EdgeTX. Belo
 
 **Sensors**
 
-<figure><img src="../../../.gitbook/assets/bw128_telemetry_sensors (1).png" alt=""><figcaption><p>Sensors portion of the Telemetry screen</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/bw128_telemetry_sensors.png" alt=""><figcaption><p>Sensors portion of the Telemetry screen</p></figcaption></figure>
 
 All previously configured sensors are listed here. The list is collapsible by clicking on the **arrow icon** to the right side of the **Sensors** label (and is collapsed when you initially open the page). The number of configured sensors will be displayed in **parentheses,** ex: (6), when the sensor list is collapsed. Sensors that have not received data since the model was loaded or the telemetry values were reset display **---** for the values. The asterisk **\*** to the left of the sensor value will flash when the sensor has received a data update. A solid asteris&#x6B;**\*** indicates that the sensors that are receiving regular updates. Sensors that are no longer receiving regular updates will not be marked with the asteris&#x6B;**\***. See [Common Telemetry Sensors](../../../color-radios/model-settings/telemetry/common-telemetry-sensors.md) for a list of commonly used sensors in EdgeTX.
 

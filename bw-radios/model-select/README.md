@@ -4,7 +4,7 @@
 
 Pressing the **\[MDL]** button from the Main view will open the **Model Select** screen.
 
-<figure><img src="../../.gitbook/assets/bw128_model-select (1).png" alt=""><figcaption><p>Model Select screen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bw128_model-select.png" alt=""><figcaption><p>Model Select screen</p></figcaption></figure>
 
 Use the **\[Roller]** or **\[Dial]** to scroll through the model slots.
 

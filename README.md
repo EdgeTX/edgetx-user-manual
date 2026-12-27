@@ -1,6 +1,6 @@
 # EdgeTX User Manual v3.0
 
-<figure><img src=".gitbook/assets/logos.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/edgetx-logos.png" alt=""><figcaption></figcaption></figure>
 
 If you would like to contribute to this guide, please take a look at the [Contribute to the User Manual](edgetx-how-to/contribute-to-the-user-manual.md) page.
 
